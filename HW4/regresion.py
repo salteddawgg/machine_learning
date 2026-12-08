@@ -118,7 +118,6 @@ plt.show()
 
 
 
-#Build design matrix X with bias column of 1s
 n = data.shape[0]
 X = np.column_stack([data[:, 4], data[:, 11], np.ones(n)])
 y = data[:, 12]
